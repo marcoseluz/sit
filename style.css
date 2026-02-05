@@ -1,0 +1,31 @@
+
+.Logo{
+w0idth: 80px;
+height: auto;
+
+}
+
+#s1 {
+display: flex;
+align-items: center;
+justify-content: center;
+padding-top: 80px;
+
+}
+
+.wrap-slider {
+width: 1000px;
+height: auto;
+
+}
+
+
+.carousel-inner{
+border-radius: 20px !important;
+
+}
+#s2{
+    padding: 80px 20px 0 20px;
+
+}
+
